@@ -14,5 +14,5 @@ I'm a 3rd-year B.Tech Computer Science Engineering student focused on building p
 - **Tools:** Git, GitHub, Postman, Linux/Windows CLI
 
 ### Connect
-- **GitHub:** [cyber-akshay-01](https://github.com/cyber-akshay-01) | [akshay-solanki-45](https://github.com/akshay-solanki-45)
+- **GitHub:** [akshay-solanki-45](https://github.com/akshay-solanki-45)
 - **Email:** [akshaypratapsingh754@gmail.com](mailto:akshaypratapsingh754@gmail.com)
